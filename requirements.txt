@@ -1,0 +1,8 @@
+streamlit
+tensorflow
+numpy
+Pillow
+plotly
+scikit-learn
+opencv-python-headless
+requests
